@@ -1,0 +1,7 @@
+Sequence detector: input bit "din" each clock.
+Output "found" = 1 when the last 4 bits were 1,0,1,1.
+Overlapping allowed (1011011 gives 2 matches).
+Traffic light: states GREEN, YELLOW, RED.
+GREEN lasts G ticks, YELLOW 2 ticks, RED R ticks, then repeat.
+Outputs: one-hot green, yellow, red.
+Reset (rst) puts both in their start state.

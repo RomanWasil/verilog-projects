@@ -1,0 +1,6 @@
+state   w=0   w=1
+S0      S0    S1
+S1      S2    S1
+S2      S0    S3
+S3      S2    S4
+S4      S2    S1

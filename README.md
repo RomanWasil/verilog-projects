@@ -1,8 +1,8 @@
 # Verilog Projects
 
-One small Verilog design at a time, simulated with Icarus Verilog and checked in GTKWave. These are practice for the FPGA logic on my [machine health node](https://github.com/rome9080/machine-health-node), a 4-layer FPGA board for monitoring machine vibration. Each folder has its own README with the design, the commands to run it, and what the waveforms show.
+One small Verilog design at a time, simulated with Icarus Verilog and checked in GTKWave. These are practice for the FPGA logic on my [machine health node](https://github.com/RomanWasil/machine-health-node), a 4-layer FPGA board for monitoring machine vibration. Each folder has its own README with the design, the commands to run it, and what the waveforms show.
 
-My KiCad boards are in [pcb-design-projects](https://github.com/rome9080/pcb-design-projects).
+My KiCad boards are in [pcb-design-projects](https://github.com/RomanWasil/pcb-design-projects).
 
 | # | Project | What I practiced | Status |
 |---|---------|------------------|--------|

@@ -1,0 +1,6 @@
+SPI master, 8 bits, most significant bit first
+Inputs:  clk, rst, start, cpol, cpha, tx_data[7:0], miso
+Outputs: sclk, mosi, cs_n, rx_data[7:0], busy, done
+start = 1 while idle begins one transfer
+Sends and receives one byte at the same time
+Must work in all 4 modes

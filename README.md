@@ -12,7 +12,12 @@ My KiCad boards are in [pcb-design-projects](https://github.com/RomanWasil/pcb-d
 | 4 | [Sequence detector and traffic light](04-sequence-fsm/) | Three-block FSM style, state tables, overlapping pattern detection, timer-driven state changes | Done, simulated |
 | 5 | [SPI master](05-spi-master/) | Clock divider, FSM plus shift registers, all four SPI modes, testbench with a model slave | Done, simulated |
 
-More projects will be added to this table as they are finished.
+## Larger projects
+
+| Project | What it is | Status |
+|---------|------------|--------|
+| [UART with FIFO](https://github.com/RomanWasil/fpga-sensor-hub) | Transmitter, receiver and FIFO with a loopback testbench | Planned |
+| [Machine health core](https://github.com/RomanWasil/fpga-vibration-filter) | Fixed-point filter, RMS and peak features, alarm, UART report | Planned |
 
 ## Tools
 
